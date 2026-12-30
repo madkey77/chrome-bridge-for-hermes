@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hermes E2E Fixture</title>
+</head>
+<body>
+<h1>Hermes E2E Fixture</h1>
+<form id="f">
+  <input id="name" type="text" aria-label="Name">
+  <button id="go" type="button">Go</button>
+</form>
+<div id="plain">not focusable</div>
+<div id="ce" contenteditable="true"><b>old</b> text</div>
+<p id="celog"></p>
+<p id="out"></p>
+<p id="submitted">no</p>
+<div style="height:2000px"></div>
+<div id="blue" style="height:2000px;background:#0000ff"></div>
+<script>
+  document.getElementById("go").addEventListener("click", function () {
+    document.getElementById("out").textContent = "Clicked:" + document.getElementById("name").value;
+  });
+  document.getElementById("f").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    document.getElementById("submitted").textContent = "yes";
+  });
+  document.getElementById("ce").addEventListener("beforeinput", function (ev) {
+    document.getElementById("celog").textContent += ev.inputType + ";";
+  });
+  setTimeout(function () {
+    var el = document.createElement("div");
+    el.id = "late";
+    el.textContent = "late";
+    document.body.appendChild(el);
+  }, 500);
+</script>
+</body>
+</html>

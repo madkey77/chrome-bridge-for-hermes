@@ -1,0 +1,367 @@
+{
+  "name": {
+    "message": "Chrome Bridge for Hermes Agent"
+  },
+  "description": {
+    "message": "Não oficial — sem afiliação com a Nous Research. Deixa seu agente Hermes usar o seu Chrome logado, dentro das regras que você definir."
+  },
+  "brandName": {
+    "message": "Chrome Bridge"
+  },
+  "brandSub": {
+    "message": "para o Hermes Agent"
+  },
+  "unofficial": {
+    "message": "Não oficial — sem afiliação com a Nous Research."
+  },
+  "enabled": {
+    "message": "Ligado"
+  },
+  "disabled": {
+    "message": "Desligado"
+  },
+  "enabledLabel": {
+    "message": "Deixar o Hermes usar o Chrome"
+  },
+  "statusRegion": {
+    "message": "Estado"
+  },
+  "stateOff": {
+    "message": "Desligado"
+  },
+  "stateOffDetail": {
+    "message": "O Hermes não usa o Chrome enquanto isto estiver desligado."
+  },
+  "stateConnecting": {
+    "message": "Conectando…"
+  },
+  "stateAuthenticating": {
+    "message": "Conferindo a ponte…"
+  },
+  "stateConnected": {
+    "message": "Conectado"
+  },
+  "stateError": {
+    "message": "Sem conexão"
+  },
+  "stateDisconnected": {
+    "message": "Esperando a ponte"
+  },
+  "statePaused": {
+    "message": "Pausado"
+  },
+  "pause": {
+    "message": "Pausar"
+  },
+  "resume": {
+    "message": "Retomar"
+  },
+  "warnOn": {
+    "message": "Ligado, o Hermes pode agir no Chrome com as suas contas logadas, dentro das suas regras de sites."
+  },
+  "accessNone": {
+    "message": "Nenhuma conversa tem acesso agora"
+  },
+  "accessOne": {
+    "message": "1 conversa tem acesso"
+  },
+  "accessMany": {
+    "message": "$1 conversas têm acesso"
+  },
+  "recentActions": {
+    "message": "Últimas ações"
+  },
+  "noActions": {
+    "message": "Nenhuma ação ainda."
+  },
+  "errorShort": {
+    "message": "erro"
+  },
+  "pairAgain": {
+    "message": "Parear de novo"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "pairTitle": {
+    "message": "Parear com o Hermes"
+  },
+  "pairLead": {
+    "message": "Peça ao Hermes no chat para parear o Chrome. Ele mostra o endereço da ponte e um código de uso único: digite os dois aqui."
+  },
+  "bridgeAddress": {
+    "message": "Endereço da ponte"
+  },
+  "pairingCode": {
+    "message": "Código de pareamento"
+  },
+  "pair": {
+    "message": "Parear"
+  },
+  "pairing": {
+    "message": "Pareando…"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "pairErrBadCode": {
+    "message": "Esse código não confere. Confira, ou peça um novo ao Hermes."
+  },
+  "pairErrExpired": {
+    "message": "Esse código expirou ou já foi usado. Peça um novo ao Hermes."
+  },
+  "pairErrLocked": {
+    "message": "Muitas tentativas erradas, e esse código não vale mais. Peça um novo ao Hermes."
+  },
+  "pairErrBadUrl": {
+    "message": "Digite o endereço que o Hermes mostrou, como ws://127.0.0.1:18765."
+  },
+  "pairErrFormat": {
+    "message": "O código tem 12 letras e números, como K7QM-2XPA-9ZZZ."
+  },
+  "pairUnreachable": {
+    "message": "Ainda não deu para falar com a ponte neste endereço. Confira o endereço e se o Hermes está rodando, ou toque em Cancelar."
+  },
+  "sessionNotForScheduled": {
+    "message": "Uma tarefa agendada só pode ser liberada desta vez."
+  },
+  "pairErrOther": {
+    "message": "A ponte recusou o código. Peça um novo ao Hermes."
+  },
+  "settingsTitle": {
+    "message": "Configurações — Chrome Bridge for Hermes Agent"
+  },
+  "approvalsTitle": {
+    "message": "Aprovações"
+  },
+  "askModeLegend": {
+    "message": "Pedir permissão antes de o Hermes usar um site"
+  },
+  "askAlways": {
+    "message": "Sempre"
+  },
+  "askAlwaysHint": {
+    "message": "Cada tarefa ou conversa pede antes, inclusive para ler."
+  },
+  "askActions": {
+    "message": "Só para ações"
+  },
+  "askActionsHint": {
+    "message": "Ler é livre. Clicar, digitar, ir para uma página e abrir abas pedem antes."
+  },
+  "askNever": {
+    "message": "Nunca"
+  },
+  "askNeverHint": {
+    "message": "Sem aprovação para sites liberados. Sites bloqueados e de pedir sempre continuam valendo."
+  },
+  "neverTitle": {
+    "message": "Desligar as aprovações?"
+  },
+  "neverBody": {
+    "message": "O Hermes vai poder ler e agir em todo site liberado com as suas contas logadas, sem pedir. Sites bloqueados e de pedir sempre continuam valendo. Só faça isso se você confia em tudo que consegue falar com o seu Hermes."
+  },
+  "neverConfirm": {
+    "message": "Desligar aprovações"
+  },
+  "browserApproval": {
+    "message": "Aprovar no navegador"
+  },
+  "browserApprovalHint": {
+    "message": "A liberação só vale numa janela que esta extensão abre, nunca pelo chat do Hermes. Você precisa estar neste computador para responder."
+  },
+  "allowUnattended": {
+    "message": "Permitir em tarefas agendadas"
+  },
+  "allowUnattendedHint": {
+    "message": "Tarefas agendadas não têm a quem pedir. Com isto ligado, elas podem receber acesso sem uma pessoa aprovar."
+  },
+  "sitesTitle": {
+    "message": "Sites"
+  },
+  "siteModeLegend": {
+    "message": "Quais sites o Hermes pode usar"
+  },
+  "modeBlocklist": {
+    "message": "Todos, menos os bloqueados"
+  },
+  "modeAllowlist": {
+    "message": "Só os sites liberados"
+  },
+  "modeBlocklistHint": {
+    "message": "Qualquer site pode ser usado, menos os bloqueados abaixo."
+  },
+  "modeAllowlistHint": {
+    "message": "Só os sites listados abaixo como liberados ou de pedir sempre podem ser usados."
+  },
+  "sitesCaption": {
+    "message": "Regras de sites"
+  },
+  "colSite": {
+    "message": "Site"
+  },
+  "colRule": {
+    "message": "Regra"
+  },
+  "colActions": {
+    "message": "Ações"
+  },
+  "levelAllow": {
+    "message": "Liberado"
+  },
+  "levelAsk": {
+    "message": "Pedir sempre"
+  },
+  "levelBlock": {
+    "message": "Bloqueado"
+  },
+  "ruleFor": {
+    "message": "Regra para $1"
+  },
+  "remove": {
+    "message": "Remover"
+  },
+  "removeSite": {
+    "message": "Remover $1"
+  },
+  "noSites": {
+    "message": "Nenhum site na lista."
+  },
+  "newSiteLabel": {
+    "message": "Site para adicionar"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "addEmpty": {
+    "message": "Digite um site, como mail.example.com."
+  },
+  "addBad": {
+    "message": "Isso não é um nome de site. Use só o endereço, como mail.example.com."
+  },
+  "fixedLocks": {
+    "message": "Sempre bloqueados, diga a lista o que disser: páginas que não são http ou https, a Chrome Web Store e os endereços deste próprio computador."
+  },
+  "accessTitle": {
+    "message": "Acessos ativos"
+  },
+  "accessHint": {
+    "message": "Cada conversa só recebe os sites que pediu. “Só esta vez” acaba depois de 20 minutos sem uso (no máximo 4 horas); “Nesta sessão” acaba em 24 horas. Reiniciar o Chrome encerra todos."
+  },
+  "noGrants": {
+    "message": "Nenhuma conversa tem acesso agora."
+  },
+  "scopeTask": {
+    "message": "só esta vez"
+  },
+  "scopeSession": {
+    "message": "nesta sessão"
+  },
+  "until": {
+    "message": "até $1"
+  },
+  "revoke": {
+    "message": "Revogar"
+  },
+  "revokeFor": {
+    "message": "Revogar o acesso de $1"
+  },
+  "revoked": {
+    "message": "Acesso revogado"
+  },
+  "saved": {
+    "message": "Salvo"
+  },
+  "added": {
+    "message": "Site adicionado"
+  },
+  "removed": {
+    "message": "Site removido"
+  },
+  "updatesTitle": {
+    "message": "Atualizações"
+  },
+  "updateCheck": {
+    "message": "Procurar versões novas"
+  },
+  "updateCheckHint": {
+    "message": "Uma vez por dia, consulta a última versão no GitHub e avisa no popup. Nada é instalado sozinho."
+  },
+  "versionLine": {
+    "message": "Versão $1"
+  },
+  "approveTitle": {
+    "message": "O Hermes pede para usar o Chrome"
+  },
+  "approveFrom": {
+    "message": "Da conversa"
+  },
+  "approveSites": {
+    "message": "Sites"
+  },
+  "approveSubdomains": {
+    "message": "e seus subdomínios"
+  },
+  "approvePlan": {
+    "message": "Plano"
+  },
+  "approvePlanNote": {
+    "message": "Este plano foi escrito pelo agente. Só os sites acima ficam liberados, cada um com seus subdomínios (github.com também cobre gist.github.com); qualquer outro pede de novo."
+  },
+  "approveExpires": {
+    "message": "Sem resposta em $1, vale como não."
+  },
+  "deny": {
+    "message": "Negar"
+  },
+  "allowTask": {
+    "message": "Só esta vez"
+  },
+  "allowSession": {
+    "message": "Nesta sessão"
+  },
+  "allowTaskHint": {
+    "message": "“Só esta vez” acaba depois de 20 minutos sem uso."
+  },
+  "allowSessionHint": {
+    "message": "“Nesta sessão” dura até 24 horas."
+  },
+  "sessionNotForAsk": {
+    "message": "Um site marcado como “pedir sempre” só pode ser liberado desta vez."
+  },
+  "tagAsk": {
+    "message": "pedir sempre"
+  },
+  "tagBlocked": {
+    "message": "bloqueado — continua bloqueado"
+  },
+  "approveGone": {
+    "message": "Este pedido não está mais esperando"
+  },
+  "approveGoneHint": {
+    "message": "Ele foi respondido, o tempo acabou ou o Chrome reiniciou a extensão. O Hermes precisa pedir de novo."
+  },
+  "closeWindow": {
+    "message": "Fechar"
+  },
+  "approvalNoticeTitle": {
+    "message": "O Hermes pede para usar o Chrome"
+  },
+  "approvalNoticeBody": {
+    "message": "Sites: $1. Responda na janela que abriu."
+  },
+  "overlayLabel": {
+    "message": "O Hermes está usando esta aba"
+  },
+  "overlayStop": {
+    "message": "Parar"
+  },
+  "newVersion": {
+    "message": "Nova versão $1 disponível",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  }
+}

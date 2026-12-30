@@ -1,0 +1,26 @@
+name: chrome-bridge
+version: "0.2.0"
+manifest_version: 2
+api_version: 1
+description: "Chrome Bridge for Hermes Agent: use your own Chrome from Hermes, with Hermes' approval card. Unofficial — not affiliated with Nous Research."
+license: MIT-0
+homepage: https://github.com/madkey77/chrome-bridge-for-hermes
+tags: [browser, chrome]
+provides_tools:
+  - chrome_status
+  - chrome_tabs
+  - chrome_open
+  - chrome_close
+  - chrome_navigate
+  - chrome_read
+  - chrome_click
+  - chrome_type
+  - chrome_screenshot
+  - chrome_wait
+  - chrome_request_access
+  - chrome_block_site
+  - chrome_pair
+  - chrome_setup
+provides_hooks:
+  - pre_tool_call
+  - post_approval_response

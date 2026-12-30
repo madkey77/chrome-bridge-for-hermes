@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>js tests</title>
+<script type="module">
+  import { run } from './harness.js';
+  const files = ['smoke', 'auth', 'config', 'connection', 'cdp', 'feedback', 'commands', 'updater', 'policy', 'grants', 'control', 'options'];
+  const importFailures = [];
+  for (const f of files) {
+    try {
+      await import(`./${f}.test.js`);
+    } catch (err) {
+      importFailures.push({ name: `import ${f}.test.js`, error: String((err && err.stack) || err) });
+    }
+  }
+  try {
+    const res = await run();
+    res.failed.push(...importFailures);
+    window.__results = res;
+  } catch (err) {
+    window.__results = { passed: 0, failed: [{ name: 'runner', error: String(err) }, ...importFailures] };
+  }
+</script>

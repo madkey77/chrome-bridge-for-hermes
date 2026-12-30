@@ -1,0 +1,83 @@
+body { width: 340px; padding: 14px 14px 10px; }
+
+/* ---- header ---- */
+.top { display: flex; align-items: center; gap: 10px; }
+.logo { display: block; width: 32px; height: 32px; }
+.brand { flex: 1; min-width: 0; }
+.brand h1 { margin: 0; font-size: 15px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.15; }
+.brand p { margin: 0; color: var(--muted); font-size: 12px; }
+
+/* ---- pairing ---- */
+.pair { margin-top: 16px; }
+.pair h2 { margin: 0; font-size: 14px; font-weight: 650; }
+.pair .lead { margin: 4px 0 14px; color: var(--muted); font-size: 12.5px; }
+.pair label { display: block; margin: 0 0 4px; color: var(--muted); font-size: 12px; }
+.pair input { width: 100%; }
+.pair .field-error + label, .pair input + label { margin-top: 12px; }
+.pair input.code { height: 40px; font-size: 16px; letter-spacing: .08em; text-transform: uppercase; }
+.pair input.code::placeholder { text-transform: none; letter-spacing: .08em; }
+.actions { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.waiting { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); }
+.trouble { margin: 10px 0 0; color: var(--danger); font-size: 12px; overflow-wrap: anywhere; }
+.trouble .mono { color: var(--muted); font-size: 11.5px; }
+
+/* ---- state ---- */
+#mainView { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+#mainView[hidden] { display: none; }
+.state {
+  display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 12px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised);
+}
+.state-line { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 9px; }
+.state .dot { margin-top: 5px; }
+.status-text { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+#status { font-weight: 600; }
+.detail { display: block; color: var(--muted); font-size: 12px; }
+.detail:empty { display: none; }
+
+.state[data-state="off"] .dot,
+.state[data-state="disconnected"] .dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--muted); }
+.state[data-state="connected"] .dot { background: var(--ok); }
+.state[data-state="connecting"] .dot,
+.state[data-state="authenticating"] .dot { background: var(--busy); animation: breathe 1.4s ease-in-out infinite; }
+.state[data-state="error"] .dot { background: var(--danger); }
+.state[data-state="error"] #status { color: var(--danger); }
+.state[data-paused="true"] { border-color: color-mix(in srgb, var(--danger) 45%, var(--line)); background: var(--danger-tint); }
+.state[data-paused="true"] .dot { background: var(--danger); animation: none; box-shadow: none; }
+.state[data-paused="true"] #status { color: var(--danger); }
+@media (prefers-reduced-motion: reduce) { .state .dot { animation: none !important; } }
+
+/* ---- access line ---- */
+.access {
+  display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px 2px; border: 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: none;
+  color: var(--ink); font: inherit; text-align: start; cursor: pointer;
+}
+.access span { flex: 1; }
+.access .chev-right { color: var(--muted); }
+.access:hover .chev-right { color: var(--ink); }
+
+/* ---- log ---- */
+.log h2 { margin: 0 0 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+#log { list-style: none; margin: 0; padding: 0; max-height: 160px; overflow-y: auto; scrollbar-width: thin; }
+#log li { display: flex; align-items: baseline; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+#log li:last-child { border-bottom: 0; }
+#log .cmd { font-family: var(--mono); font-size: 12px; }
+#log .code {
+  padding: 1px 6px; border-radius: 4px; background: var(--line); color: var(--ink);
+  font-family: var(--mono); font-size: 10.5px; font-weight: 600;
+}
+#log .code.fail { background: var(--danger-tint); color: var(--danger); }
+#log .t { margin-left: auto; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+#log li.empty { color: var(--muted); border-bottom: 0; }
+
+/* ---- footer ---- */
+.foot { display: flex; align-items: center; gap: 12px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; }
+.summary-val { flex: 1; min-width: 0; color: var(--muted); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---- new version notice ---- */
+.notice {
+  display: block; margin: 8px 0; padding: 8px 10px; border-radius: 8px;
+  border: 1px solid var(--line, currentColor); color: var(--ink); font-size: 12px; text-decoration: none;
+}
+.notice:hover { text-decoration: underline; }

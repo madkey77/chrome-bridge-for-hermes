@@ -1,0 +1,379 @@
+{
+  "name": {
+    "message": "Chrome Bridge for Hermes Agent",
+    "description": "Extension name"
+  },
+  "description": {
+    "message": "Unofficial — not affiliated with Nous Research. Lets your Hermes agent use your signed-in Chrome, within the rules you set."
+  },
+  "brandName": {
+    "message": "Chrome Bridge"
+  },
+  "brandSub": {
+    "message": "for Hermes Agent"
+  },
+  "unofficial": {
+    "message": "Unofficial — not affiliated with Nous Research."
+  },
+  "enabled": {
+    "message": "On",
+    "description": "Label of the main on/off switch"
+  },
+  "disabled": {
+    "message": "Off",
+    "description": "Text next to the main switch when it is off"
+  },
+  "enabledLabel": {
+    "message": "Let Hermes use Chrome",
+    "description": "Accessible name of the main switch"
+  },
+  "statusRegion": {
+    "message": "Status"
+  },
+  "stateOff": {
+    "message": "Off"
+  },
+  "stateOffDetail": {
+    "message": "Hermes can't use Chrome while this is off."
+  },
+  "stateConnecting": {
+    "message": "Connecting…"
+  },
+  "stateAuthenticating": {
+    "message": "Checking the bridge…"
+  },
+  "stateConnected": {
+    "message": "Connected"
+  },
+  "stateError": {
+    "message": "Can't connect"
+  },
+  "stateDisconnected": {
+    "message": "Waiting for the bridge"
+  },
+  "statePaused": {
+    "message": "Paused"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "warnOn": {
+    "message": "While on, Hermes can act in Chrome with your signed-in accounts, within your site rules."
+  },
+  "accessNone": {
+    "message": "No conversation has access right now"
+  },
+  "accessOne": {
+    "message": "1 conversation has access"
+  },
+  "accessMany": {
+    "message": "$1 conversations have access",
+    "description": "$1 = a number"
+  },
+  "recentActions": {
+    "message": "Recent actions"
+  },
+  "noActions": {
+    "message": "No actions yet."
+  },
+  "errorShort": {
+    "message": "error"
+  },
+  "pairAgain": {
+    "message": "Pair again"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "pairTitle": {
+    "message": "Pair with Hermes"
+  },
+  "pairLead": {
+    "message": "Ask Hermes in chat to pair Chrome. It shows the bridge address and a one-time code: enter both here."
+  },
+  "bridgeAddress": {
+    "message": "Bridge address"
+  },
+  "pairingCode": {
+    "message": "Pairing code"
+  },
+  "pair": {
+    "message": "Pair"
+  },
+  "pairing": {
+    "message": "Pairing…"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "pairErrBadCode": {
+    "message": "That code is not right. Check it, or ask Hermes for a new one."
+  },
+  "pairErrExpired": {
+    "message": "That code has expired or was already used. Ask Hermes for a new one."
+  },
+  "pairErrLocked": {
+    "message": "Too many wrong tries, so that code no longer works. Ask Hermes for a new one."
+  },
+  "pairErrBadUrl": {
+    "message": "Enter the address Hermes showed, like ws://127.0.0.1:18765."
+  },
+  "pairErrFormat": {
+    "message": "The code has 12 letters and digits, like K7QM-2XPA-9ZZZ."
+  },
+  "pairUnreachable": {
+    "message": "Can't reach the bridge at this address yet. Check the address, and that Hermes is running; or press Cancel."
+  },
+  "sessionNotForScheduled": {
+    "message": "A scheduled task can only be allowed this time."
+  },
+  "pairErrOther": {
+    "message": "The bridge refused the code. Ask Hermes for a new one."
+  },
+  "settingsTitle": {
+    "message": "Settings — Chrome Bridge for Hermes Agent"
+  },
+  "approvalsTitle": {
+    "message": "Approvals"
+  },
+  "askModeLegend": {
+    "message": "Ask before Hermes uses a site"
+  },
+  "askAlways": {
+    "message": "Always"
+  },
+  "askAlwaysHint": {
+    "message": "Each task or conversation asks first, reading included."
+  },
+  "askActions": {
+    "message": "Only for actions"
+  },
+  "askActionsHint": {
+    "message": "Reading is free. Clicking, typing, going to a page and opening tabs ask first."
+  },
+  "askNever": {
+    "message": "Never"
+  },
+  "askNeverHint": {
+    "message": "No approval for allowed sites. Blocked and ask-every-time sites still apply."
+  },
+  "neverTitle": {
+    "message": "Turn off approvals?"
+  },
+  "neverBody": {
+    "message": "Hermes will be able to read and act on every allowed site with your signed-in accounts, without asking. Blocked and ask-every-time sites still apply. Only do this if you trust everything that can reach your Hermes."
+  },
+  "neverConfirm": {
+    "message": "Turn off approvals"
+  },
+  "browserApproval": {
+    "message": "Approve in Chrome"
+  },
+  "browserApprovalHint": {
+    "message": "Access is given only in a window this extension opens, never from the Hermes chat. You need to be at this computer to answer."
+  },
+  "allowUnattended": {
+    "message": "Allow in scheduled tasks"
+  },
+  "allowUnattendedHint": {
+    "message": "Scheduled tasks have nobody to ask. With this on, they can be given access without a person approving it."
+  },
+  "sitesTitle": {
+    "message": "Sites"
+  },
+  "siteModeLegend": {
+    "message": "Which sites Hermes can use"
+  },
+  "modeBlocklist": {
+    "message": "All except blocked"
+  },
+  "modeAllowlist": {
+    "message": "Only allowed sites"
+  },
+  "modeBlocklistHint": {
+    "message": "Every site can be used, except the ones blocked below."
+  },
+  "modeAllowlistHint": {
+    "message": "Only the sites listed below as allowed or ask every time can be used."
+  },
+  "sitesCaption": {
+    "message": "Site rules"
+  },
+  "colSite": {
+    "message": "Site"
+  },
+  "colRule": {
+    "message": "Rule"
+  },
+  "colActions": {
+    "message": "Actions"
+  },
+  "levelAllow": {
+    "message": "Allowed"
+  },
+  "levelAsk": {
+    "message": "Ask every time"
+  },
+  "levelBlock": {
+    "message": "Blocked"
+  },
+  "ruleFor": {
+    "message": "Rule for $1",
+    "description": "$1 = a site"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "removeSite": {
+    "message": "Remove $1",
+    "description": "$1 = a site"
+  },
+  "noSites": {
+    "message": "No sites listed."
+  },
+  "newSiteLabel": {
+    "message": "Site to add"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "addEmpty": {
+    "message": "Type a site, like mail.example.com."
+  },
+  "addBad": {
+    "message": "That is not a site name. Use only the host, like mail.example.com."
+  },
+  "fixedLocks": {
+    "message": "Always blocked, whatever the list says: pages that are not http or https, the Chrome Web Store and this computer's own addresses."
+  },
+  "accessTitle": {
+    "message": "Active access"
+  },
+  "accessHint": {
+    "message": "Each conversation only gets the sites it asked for. “Only this time” ends after 20 minutes without use (4 hours at most); “This session” ends after 24 hours. Restarting Chrome ends all of them."
+  },
+  "noGrants": {
+    "message": "No conversation has access right now."
+  },
+  "scopeTask": {
+    "message": "only this time"
+  },
+  "scopeSession": {
+    "message": "this session"
+  },
+  "until": {
+    "message": "until $1",
+    "description": "$1 = a time"
+  },
+  "revoke": {
+    "message": "Revoke"
+  },
+  "revokeFor": {
+    "message": "Revoke access of $1",
+    "description": "$1 = a conversation id"
+  },
+  "revoked": {
+    "message": "Access revoked"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "added": {
+    "message": "Site added"
+  },
+  "removed": {
+    "message": "Site removed"
+  },
+  "updatesTitle": {
+    "message": "Updates"
+  },
+  "updateCheck": {
+    "message": "Check for new versions"
+  },
+  "updateCheckHint": {
+    "message": "Once a day, asks GitHub for the latest release and tells you in the popup. Nothing is installed by itself."
+  },
+  "versionLine": {
+    "message": "Version $1",
+    "description": "$1 = version"
+  },
+  "approveTitle": {
+    "message": "Hermes asks to use Chrome"
+  },
+  "approveFrom": {
+    "message": "From the conversation"
+  },
+  "approveSites": {
+    "message": "Sites"
+  },
+  "approveSubdomains": {
+    "message": "and its subdomains"
+  },
+  "approvePlan": {
+    "message": "Plan"
+  },
+  "approvePlanNote": {
+    "message": "The agent wrote this plan. Only the sites above are covered, each with its subdomains (github.com also covers gist.github.com); anything else asks again."
+  },
+  "approveExpires": {
+    "message": "No answer in $1 means no.",
+    "description": "$1 = m:ss"
+  },
+  "deny": {
+    "message": "Deny"
+  },
+  "allowTask": {
+    "message": "Only this time"
+  },
+  "allowSession": {
+    "message": "This session"
+  },
+  "allowTaskHint": {
+    "message": "“Only this time” ends after 20 minutes without use."
+  },
+  "allowSessionHint": {
+    "message": "“This session” lasts up to 24 hours."
+  },
+  "sessionNotForAsk": {
+    "message": "A site marked “ask every time” can only be allowed this time."
+  },
+  "tagAsk": {
+    "message": "ask every time"
+  },
+  "tagBlocked": {
+    "message": "blocked — stays blocked"
+  },
+  "approveGone": {
+    "message": "This request is no longer waiting"
+  },
+  "approveGoneHint": {
+    "message": "It was answered, it timed out, or Chrome restarted the extension. Hermes has to ask again."
+  },
+  "closeWindow": {
+    "message": "Close"
+  },
+  "approvalNoticeTitle": {
+    "message": "Hermes asks to use Chrome"
+  },
+  "approvalNoticeBody": {
+    "message": "Sites: $1. Answer in the window that opened.",
+    "description": "$1 = sites"
+  },
+  "overlayLabel": {
+    "message": "Hermes is using this tab"
+  },
+  "overlayStop": {
+    "message": "Stop"
+  },
+  "newVersion": {
+    "message": "New version $1 available",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  }
+}

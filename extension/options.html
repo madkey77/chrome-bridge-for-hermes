@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="settingsTitle">Settings — Chrome Bridge for Hermes Agent</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header class="head">
+      <img src="icons/icon48.png" alt="" width="40" height="40">
+      <div>
+        <h1 data-i18n="name">Chrome Bridge for Hermes Agent</h1>
+        <p class="muted" data-i18n="unofficial">Unofficial — not affiliated with Nous Research.</p>
+      </div>
+    </header>
+
+    <section class="group" aria-labelledby="hApprovals">
+      <h2 id="hApprovals" data-i18n="approvalsTitle">Approvals</h2>
+      <fieldset class="choice" id="askMode">
+        <legend data-i18n="askModeLegend">Ask before Hermes uses a site</legend>
+        <label class="option">
+          <input type="radio" name="askMode" value="always">
+          <span><b data-i18n="askAlways">Always</b><small data-i18n="askAlwaysHint">Each task or conversation asks first, reading included.</small></span>
+        </label>
+        <label class="option">
+          <input type="radio" name="askMode" value="actions">
+          <span><b data-i18n="askActions">Only for actions</b><small data-i18n="askActionsHint">Reading is free. Clicking, typing, going to a page and opening tabs ask first.</small></span>
+        </label>
+        <label class="option">
+          <input type="radio" name="askMode" value="never">
+          <span><b data-i18n="askNever">Never</b><small data-i18n="askNeverHint">No approval for allowed sites. Blocked and ask-every-time sites still apply.</small></span>
+        </label>
+      </fieldset>
+
+      <div class="row">
+        <div class="row-text">
+          <label for="browserApproval" data-i18n="browserApproval">Approve in Chrome</label>
+          <small id="browserApprovalHint" data-i18n="browserApprovalHint">Access is given only in a window this extension opens, never from the Hermes chat. You need to be at this computer to answer.</small>
+        </div>
+        <label class="switch"><input id="browserApproval" type="checkbox" role="switch" aria-describedby="browserApprovalHint"><span class="track" aria-hidden="true"></span></label>
+      </div>
+      <div class="row">
+        <div class="row-text">
+          <label for="allowUnattended" data-i18n="allowUnattended">Allow in scheduled tasks</label>
+          <small id="allowUnattendedHint" data-i18n="allowUnattendedHint">Scheduled tasks have nobody to ask. With this on, they can be given access without a person approving it.</small>
+        </div>
+        <label class="switch"><input id="allowUnattended" type="checkbox" role="switch" aria-describedby="allowUnattendedHint"><span class="track" aria-hidden="true"></span></label>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="hSites">
+      <h2 id="hSites" data-i18n="sitesTitle">Sites</h2>
+      <fieldset id="siteMode">
+        <legend data-i18n="siteModeLegend">Which sites Hermes can use</legend>
+        <div class="segmented">
+          <label><input type="radio" name="siteMode" value="blocklist"><span data-i18n="modeBlocklist">All except blocked</span></label>
+          <label><input type="radio" name="siteMode" value="allowlist"><span data-i18n="modeAllowlist">Only allowed sites</span></label>
+        </div>
+      </fieldset>
+      <p class="muted hint" id="modeHint"></p>
+
+      <table class="sites" id="sitesTable">
+        <caption class="sr-only" data-i18n="sitesCaption">Site rules</caption>
+        <thead><tr><th scope="col" data-i18n="colSite">Site</th><th scope="col" data-i18n="colRule">Rule</th><th scope="col"><span class="sr-only" data-i18n="colActions">Actions</span></th></tr></thead>
+        <tbody id="sites"></tbody>
+      </table>
+
+      <form id="addForm" class="add" novalidate>
+        <label for="newHost" class="sr-only" data-i18n="newSiteLabel">Site to add</label>
+        <input id="newHost" type="text" spellcheck="false" autocomplete="off" placeholder="mail.example.com" aria-describedby="addError">
+        <label for="newLevel" class="sr-only" data-i18n="colRule">Rule</label>
+        <select id="newLevel"></select>
+        <button class="btn secondary" type="submit" data-i18n="add">Add</button>
+      </form>
+      <p id="addError" class="field-error" role="alert" hidden></p>
+      <p class="muted hint" data-i18n="fixedLocks">Always blocked, whatever the list says: pages that are not http or https, the Chrome Web Store and this computer's own addresses.</p>
+    </section>
+
+    <section class="group" id="access" aria-labelledby="hAccess">
+      <h2 id="hAccess" data-i18n="accessTitle">Active access</h2>
+      <p class="muted hint" data-i18n="accessHint">Each conversation only gets the sites it asked for. "Only this time" ends after 20 minutes without use (4 hours at most); "This session" ends after 24 hours. Restarting Chrome ends all of them.</p>
+      <ul id="grants" class="grants"></ul>
+    </section>
+
+    <section class="group" aria-labelledby="hUpdates">
+      <h2 id="hUpdates" data-i18n="updatesTitle">Updates</h2>
+      <div class="row">
+        <div class="row-text">
+          <label for="updateCheck" data-i18n="updateCheck">Check for new versions</label>
+          <small id="updateCheckHint" data-i18n="updateCheckHint">Once a day, asks GitHub for the latest release and tells you in the popup. Nothing is installed by itself.</small>
+        </div>
+        <label class="switch"><input id="updateCheck" type="checkbox" role="switch" aria-describedby="updateCheckHint"><span class="track" aria-hidden="true"></span></label>
+      </div>
+      <p class="muted hint" id="version"></p>
+    </section>
+  </main>
+
+  <dialog id="neverDialog" aria-labelledby="neverTitle" aria-describedby="neverBody">
+    <form method="dialog">
+      <h2 id="neverTitle" data-i18n="neverTitle">Turn off approvals?</h2>
+      <p id="neverBody" data-i18n="neverBody">Hermes will be able to read and act on every allowed site with your signed-in accounts, without asking. Blocked and ask-every-time sites still apply. Only do this if you trust everything that can reach your Hermes.</p>
+      <div class="dialog-actions">
+        <button class="btn secondary" value="cancel" data-i18n="cancel" autofocus>Cancel</button>
+        <button class="btn danger" value="confirm" data-i18n="neverConfirm">Turn off approvals</button>
+      </div>
+    </form>
+  </dialog>
+
+  <p id="toast" class="toast" role="status" aria-live="polite"></p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

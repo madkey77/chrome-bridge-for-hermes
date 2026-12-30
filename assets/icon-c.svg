@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Chrome Bridge for Hermes Agent: a winged pointer</title>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#fbfaf7"/>
+  <g fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 30 L70 100 L85 85 L96 108 L108 102 L97 79 L118 79 Z"/>
+    <path d="M62 62 C52 40 36 26 12 22 Q8 40 24 44 Q20 60 38 62 Q36 76 62 80"/>
+  </g>
+</svg>

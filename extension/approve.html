@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="approveTitle">Hermes asks to use Chrome</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="approve.css">
+</head>
+<body>
+  <main id="ask" hidden aria-labelledby="title">
+    <header class="head">
+      <img src="icons/icon48.png" alt="" width="28" height="28">
+      <h1 id="title" tabindex="-1" data-i18n="approveTitle">Hermes asks to use Chrome</h1>
+    </header>
+    <p class="who"><span data-i18n="approveFrom">From the conversation</span> <code id="sessionId"></code></p>
+
+    <h2 data-i18n="approveSites">Sites</h2>
+    <ul id="sites" class="sites"></ul>
+
+    <h2 data-i18n="approvePlan">Plan</h2>
+    <p id="plan" class="plan"></p>
+    <p class="note" data-i18n="approvePlanNote">This plan was written by the agent. Only the sites above are covered; anything else asks again.</p>
+
+    <p id="expires" class="expires" role="timer" aria-live="off"></p>
+    <div class="actions">
+      <button id="deny" class="btn secondary" type="button" data-i18n="deny">Deny</button>
+      <span class="grow"></span>
+      <button id="task" class="btn primary" type="button" data-i18n="allowTask" aria-describedby="taskHint">Only this time</button>
+      <button id="session" class="btn secondary" type="button" data-i18n="allowSession" aria-describedby="sessionHint">This session</button>
+    </div>
+    <p class="hints"><span id="taskHint" data-i18n="allowTaskHint">"Only this time" ends after 20 minutes without use.</span> <span id="sessionHint" data-i18n="allowSessionHint">"This session" lasts up to 24 hours.</span></p>
+  </main>
+
+  <main id="gone" hidden>
+    <h1 data-i18n="approveGone">This request is no longer waiting</h1>
+    <p data-i18n="approveGoneHint">It was answered, it timed out, or Chrome restarted the extension. Hermes has to ask again.</p>
+    <button id="close" class="btn secondary" type="button" data-i18n="closeWindow">Close</button>
+  </main>
+  <script type="module" src="approve.js"></script>
+</body>
+</html>
