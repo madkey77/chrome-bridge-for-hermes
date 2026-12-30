@@ -121,6 +121,11 @@ redirecionamento no meio da tarefa, fora do que você aprovou, é recusado (`APP
 que ele já tinha lido daquela página é descartado. Se uma página que você abriu ou para a qual navegou
 cai num site assim, o Hermes recebe de volta só o domínio.
 
+**CAPTCHAs.** Por padrão o Hermes para e pede que você resolva o CAPTCHA no Chrome. Se você disser na
+conversa que ele pode resolver ("pode resolver captchas"), ele tenta, no máximo duas vezes por CAPTCHA,
+nos sites já liberados para a tarefa, e pede a você se não conseguir. Essa permissão vale só para
+aquela conversa, e ele nunca usa serviço de quebra de CAPTCHA.
+
 ## As ferramentas
 
 `chrome_status`, `chrome_tabs`, `chrome_open`, `chrome_close`, `chrome_navigate`, `chrome_read`,

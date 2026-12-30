@@ -120,6 +120,11 @@ scheduled task, or to a site that was not in the request. A site Hermes reaches 
 middle of a task, outside what you approved, is refused (`APPROVAL_REQUIRED` on the next command), and what it had read
 from that page is discarded. If a page you opened or navigated to lands on such a site, Hermes gets back only the domain.
 
+**CAPTCHAs.** By default Hermes stops and asks you to solve a CAPTCHA in Chrome. If you tell it in the
+conversation that it may solve them ("you can solve captchas"), it tries, at most twice per CAPTCHA,
+on sites already approved for the task, and asks you if it cannot. That permission lasts only for that
+conversation, and it never uses a CAPTCHA-solving service.
+
 ## The tools
 
 `chrome_status`, `chrome_tabs`, `chrome_open`, `chrome_close`, `chrome_navigate`, `chrome_read`,
